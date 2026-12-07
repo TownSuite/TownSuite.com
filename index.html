@@ -24,7 +24,7 @@
 <link rel="icon" href="/favicon.ico" sizes="any" />
 <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
 <!-- Speed: warm up the chat API origin and preload the LCP font (cuts the swap flash) -->
-<link rel="preconnect" href="https://tschat-prod.yqx.auto.k8s.townsuite.com" crossorigin />
+<link rel="preconnect" href="https://ask-beta.townsuite.com" crossorigin />
 <link rel="preload" href="fonts/dax-regular.woff2" as="font" type="font/woff2" crossorigin />
 <!-- Fonts self-hosted via styles.css (@font-face Dax) — no external font calls -->
 <link rel="stylesheet" href="styles.css" />
@@ -1655,12 +1655,11 @@ body[data-depth="on"] .x-trio__cards > .ts-mod:hover,body[data-depth="on"] .x-tr
      Real assistant (live LLM + KB) injected into a shadow root by embed.js.
      PRODUCTION: load embed.js from the chat instance so the bot can be updated
      without touching the website — swap the src below to:
-       https://tschat-public.yqx.auto.k8s.townsuite.com/embed.js   (public launch)
-       https://tschat-prod.yqx.auto.k8s.townsuite.com/embed.js (office preview)
+       https://ask-beta.townsuite.com/embed.js
      and set data-api to the matching origin. The local src below is only so the
      widget chrome renders here in the Designer preview. -->
 <script src="embed.js"
-        data-api="https://tschat-prod.yqx.auto.k8s.townsuite.com"
+        data-api="https://ask-beta.townsuite.com"
         data-lang="en" defer></script>
 
 

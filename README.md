@@ -57,7 +57,7 @@ Marketing website for **TownSuite mERP®**, positioned as *"Canada's Operational
 - `expanded.css`, `appshot.css` — homepage‑only (below‑the‑fold chapters; hero app‑shot mock).
 - `site.js` — homepage engine: theme toggle, scroll journey/chapter rail, module wire‑map hooks, chat open, and the **book‑a‑demo modal**.
 - `demo-modal.js` — the same demo modal for the lean/module/policy pages that don't load `site.js`. Guarded so it never double‑binds.
-- `embed.js` — the live **"Ask TownSuite" / TownSuite Intelligence** chat dock. In production it loads from the chat instance and calls `data-api="https://tschat-prod.yqx.auto.k8s.townsuite.com"`.
+- `embed.js` — the live **"Ask TownSuite" / TownSuite Intelligence** chat dock. In production it loads from the chat instance and calls `data-api="https://ask-beta.townsuite.com"`.
 - `modules-connect.js` — interactive module connection map on the homepage.
 - `onboarding-flow.js`, `sovereign-tour.js`, `proto-launch.js`, `logo-anim.js` — homepage animations / the interactive portal demo.
 - `311-embed.html` — the live 311 request widget, shown in an iframe inside the demo modal.
